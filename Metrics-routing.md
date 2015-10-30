@@ -8,7 +8,7 @@ public MapContainer metricRoutingMap() {
     Map<String, ListContainer> map = new HashMap<>();
     map.put("__default", aggregatorsContainer());
     map.put("my.cats.metric.exceptions", jmxAggregatorOnlyContainer());
-    map.put(“my.neat.metrics.*", statsdAggregatorOnlyContainer());
+    map.put("my.neat.metrics.*", statsdAggregatorOnlyContainer());
     return new MapContainer(map);
 }
 ```
