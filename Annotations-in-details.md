@@ -1,12 +1,13 @@
 Annotations technical description can be found in [javadoc](http://ametiste-oss.github.io/ametiste-metrics/javadoc/)
 
 Note: 
-Methods that are wrapped with annotations are limited by aop library used. If spring aop is used (default for spring), then only methods of classes created in spring context can be wrapped. 
-That covers majority of cases, however for other ones there are few workarounds: 
-1. Use aspectj load weaver with full aop support 
-2. Use factory providing your client code with prototype-scoped bean 
+Methods that are wrapped with annotations are limited by aop proxy that is used. If [spring aop](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html) is used, then only methods of classes created in spring context can be wrapped. 
+That covers majority of cases, however for specific ones there are few workarounds: 
 
-Those are to be described more detailed later 
+1. Use aspectj load weaver with full aop support 
+1. Use factory providing your client code with prototype-scoped bean 
+
+Those are to be described more detailed soon 
 
 Each annotation contains fields:
 
