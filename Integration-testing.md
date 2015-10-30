@@ -56,7 +56,7 @@ MockMetricsVerifier has several methods accessible to be called in chain, and ar
 
 - **gauge()** - asserts that metric is registered by service as gauge measure value( Gaugeable annotation)
 - **gauge(int times)** - asserts that metric is registered by service as gauge measure value times times
-- **vgauge(List<Long> values)** -  asserts that metric was registered by service as gauge measure value with given values.
+- **gauge(List<Long> values)** -  asserts that metric was registered by service as gauge measure value with given values.
 
 - **event()** - asserts that metric is registered by service as time or chrone measurement (Timeable, Chronable)
 - **event(int times)** - asserts that metric is registered by service as time or chrone measurement times times
