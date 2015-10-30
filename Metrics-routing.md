@@ -1,7 +1,7 @@
 
-Different metrics may be routed to different aggregators, since there are often cases when some metrics are required in current time only, and some are useful to be retrospected.
-By default metric library uses `MappingAggregatorRouter`, that works with map of metrics identifiers to list of routers. Metric identifier key in router also may contain wildcards, so that gives ability for metrics with definite id or metrics starting with definite id part to be registered with alternative collection of metrics aggregators.
-Example of routing redefining:
+Different metrics could be routed to different aggregators, since there are often cases when some metrics are required in current time only, and some are useful to be retrospected.
+By default metric library uses `MappingAggregatorRouter`, that works with metrics identifiers mapped by name to list of supporting it routers. Metric identifier key in router also may contain wildcards, so that gives ability for metrics with definite id or metrics starting with definite id part to be registered with alternative collection of metrics aggregators.
+Example of routing define:
 ```java
 @Bean
 public MapContainer metricRoutingMap() {
