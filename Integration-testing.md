@@ -35,11 +35,11 @@ public void testMetrics() throws Exception {
             .andExpect(status().isOk())
             .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON));
 
-    metricsService.verify(“some.method.timing").registered().event().event(1);
+    metricsService.verify("some.method.timing").registered().event().event(1);
     metricsService.verify("some.other.metric.timing").registered().event().event(1);
-    metricsService.verify(“error.counts").registered().increment().increment(1);
-    metricsService.verify(“results.number.gauge").registered().gauge().gauge(1).gauge(Arrays.asList(15));
-    metricsService.verify(“absent.metrics").notRegistered();
+    metricsService.verify("error.counts").registered().increment().increment(1);
+    metricsService.verify("results.number.gauge").registered().gauge().gauge(1).gauge(Arrays.asList(15));
+    metricsService.verify("absent.metrics").notRegistered();
 
 }
 ```
