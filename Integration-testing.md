@@ -8,7 +8,7 @@ testCompile "org.ametiste.metrics:metrics-service-mock:${metricsVersion}"
 Among with interface methods, MockMetricsService provides **`verify(..)`** and **`resetData()`** methods specifically for testing.
 
 **`verify()`**  accepts name of metric that is about to be verified as parameter, and  creates MockMetricVerifier object. On this testing step no assertions are performed and no errors are expected.
-After **verify()** was once called, no MetricsService interface methods calls are allowed (i.e no metrics are gathered) and only **verify()** methods could be called before **resetData()** is invoked. This behaviour tends to guarantee metrics gathered are only for one exact integration run, and herefore could be checked for number and for existance in definite circumstances. Its adviced to use **resetData()** invoke in @Before or @After test methods.
+After **verify()** was once called, no MetricsService interface methods calls are allowed (i.e no metrics are gathered) and only **verify()** methods could be called before **resetData()** is invoked. This behaviour tends to guarantee metrics gathered are only for one exact integration run, and herefore could be checked for number and for existance in definite circumstances. Its required to use **resetData()** invoke in @Before or @After test methods.
 
 #####Usage snippet:
 
@@ -19,6 +19,10 @@ private MockMetricsService metricsService;
 @Before
 public void setup() throws IOException, URISyntaxException {
     this.mockMvc = webAppContextSetup(this.wac).build();
+}
+
+@After
+public void tearDown() throws Exception {
     metricsService.resetData();
 }
 
