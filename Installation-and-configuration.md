@@ -1,5 +1,5 @@
 ##Binaries
-All mentioned dependencies is accessible at bintray central.
+All non experimental dependencies is accessible at bintray central.
 
 ####Usage snippets
 
