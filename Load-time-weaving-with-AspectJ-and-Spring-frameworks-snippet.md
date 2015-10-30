@@ -1,15 +1,15 @@
 ##XML configuration 
 
-1. Add dependencies 
-`org.aspectj:aspectjweaver` //this one is weaver itself
-`org.springframework:spring-instrument` // this one is for spring context load time weaving 
+1. Add dependencies:   
+`org.aspectj:aspectjweaver` //this one is weaver itself  
+`org.springframework:spring-instrument` // this one is for spring context load time weaving   
  
-1. Add <context:load-time-weaver /> in spring context for enabling it
-1. Run configuration with java agents 
--javaagent:<path_to_dependency>\aspectjweaver-[version].jar
--javaagent:<path_to_dependency>\spring-instrument-[spring-version].jar
+1. Add `<context:load-time-weaver />` in spring context for enabling it
+1. Run configuration with java agents   
+`-javaagent:<path_to_dependency>\aspectjweaver-[version].jar`  
+`-javaagent:<path_to_dependency>\spring-instrument-[spring-version].jar`  
 
-1. META-INF directory should contain xml config named 'aop.xml'. Snippet of it: 
+1. META-INF directory of project should contain xml config named 'aop.xml'. Snippet of it: 
 
 ```xml
 <aspectj>
