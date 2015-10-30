@@ -1,3 +1,4 @@
+Annotations technical description can be found in [javadoc](http://ametiste-oss.github.io/ametiste-metrics/javadoc/)
 
 Each annotation contains fields:
 
