@@ -1,0 +1,6 @@
+- **service** - main point of metrics registration in library
+- **aggregator** - in default configuration one of metrics endpoints (by default statsd and jmx)
+- **annotations** - method annotations that enable metrics registration for that method
+- **name** -  metrics logical role or description in boundaries of separate service
+- **prefix** - metrics common domain for separate configured service
+- **identifier** -  name with that metrics is registered in endpoints
