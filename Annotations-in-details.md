@@ -4,7 +4,7 @@ Note:
 Methods that are wrapped with annotations are limited by aop proxy that is used. If [spring aop](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html) is used, then only methods of beans created in spring context can be wrapped. 
 That covers majority of cases, however for specific ones there are few workarounds: 
 
-1. Use aspectj load weaver with full aspectj support. (See [Spring documentation](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html#aop-using-aspectj))
+1. Use aspectj load weaver with full aspectj support. (See [Spring documentation] (http://docs.spring.io/spring/docs/current/spring-framework-reference/html/aop.html#aop-using-aspectj) and [snippet](https://github.com/ametiste-oss/ametiste-metrics/wiki/Load-time-weaving-with-AspectJ-and-Spring-frameworks-snippet))
 1. Use factory providing your client code with prototype-scoped bean 
 
 Those are to be described more detailed soon 
