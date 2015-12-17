@@ -56,3 +56,18 @@ public String letsChron(String parameter) {
     return "mew mew";
 }
 ```
+
+Registers method execution time with name "my.amazing.metric" and prefix "with-var-prefix" that resolved from `target` object attribute `MyObject.objectAttribute`.
+```java
+class MyObject {
+
+    public String getObjectAttribute() {
+        return "with-var-prefix";
+    }    
+
+    @Timeable(name="my.amazing.metric", nameSuffixExpression="target.objectAttribute")
+    public void letsTime(String parameter) {
+        //something useful surely happens here 
+    }
+}
+```
